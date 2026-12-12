@@ -107,7 +107,7 @@ h1, h2, h3, h4, .greek-heading {
    ========================================================================== */
 
 .greek-frieze-border {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='16' viewBox='0 0 48 16'%3E%3Cpath d='M0 0h48v2H2v12h12V6h6v6h-4V8h-2v4h4V4H0V0zm24 0h24v2H26v12h12V6h6v6h-4V8h-2v4h4V4H24V0z' fill='%23d1d8e0' fill-opacity='0.9'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='16' viewBox='0 0 48 16'%3E%3Cpath d='M0 0h48v2H2v12h12V6h6v6h-4V8h-2v4h4V4H0V0zm24 0h24v2H26v12h12V6h6v6h-4V8h-2v4h4V4H24V0z' fill='%232f0410' fill-opacity='0.6'/%3E%3C/svg%3E");
   background-repeat: repeat-x;
   height: 16px;
   width: 100%;
